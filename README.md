@@ -31,8 +31,18 @@ I’m a software engineer interested in building practical AI systems and reliab
 
 ## Featured project
 
-##AVC
-**Technologies:** `Python`  · `TypeScript` ·  · `Docker` · `SQLite` · `Neo4j`
+### [AVCS — Autonomous Visual Computer System](https://github.com/nandkishorrathodk-art/AVC)
+
+AVCS is an experimental, local-inference desktop agent built around a pretrained GUI-Actor vision-language-action model. It takes a desktop screenshot and a task instruction, then predicts actions such as clicks, typing, and dragging.
+
+- **Pure-RGB control:** The active policy uses screenshot pixels and the task instruction, not the DOM, accessibility tree, or external OCR.
+- **Safety-first actions:** A fail-closed capability kernel requires explicit permissions and confidence checks before mouse or keyboard actions are allowed.
+- **Action options:** Supports a set of 10 action types, with optional drag-trajectory generation and constrained literal text entry.
+- **Local execution:** The active model path runs locally; model assets must be staged on the machine and inference does not depend on a cloud planner.
+
+**Built with:** `Python` · `PyTorch` · `Transformers` · `OpenVINO`
+
+**Status:** Experimental. The project README reports that its first three release gates are not yet passed and the 350 ms serving target has not been met; this is a work in progress, not a production-ready desktop assistant.
 
 ## Technical interests
 
